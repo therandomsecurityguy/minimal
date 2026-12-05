@@ -4,7 +4,7 @@
 
 package:
   name: redis-minimal
-  version: 8.6.2
+  version: 8.12.1
   epoch: 0
   description: "Minimal Redis server and CLI built from source"
   copyright:
@@ -12,7 +12,7 @@ package:
 
 vars:
   # SHA256 checksum of source tarball - updated by update-redis.yml workflow
-  sha256: cef021615ec4aef355a824cf933702be5def36e37ca1e9b99ab1cc5599f1748f
+  sha256: dd744f4526db575422fe2c36f8444c4c23c5d20ed7ba472be08f2d66d98ada42
 
 environment:
   contents:
